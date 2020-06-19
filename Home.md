@@ -1,2 +1,2 @@
-Este es un proyecto final llamado Your Job
-su Logo es* ## ### `![](https://www.instagram.com/p/B4h3uhaFrnK/?igshid=9mom7xhgmcyl)`
+
+![Logo](https://proyecto-final-your-job-2.now.sh/static/media/logo.087456a0.png)
